@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OM Academy</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+        color:#333;}
+
+header{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+nav{
+    background:#0059b3;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ffcc00;
+}
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero p{
+    font-size:22px;
+    margin:20px 0;
+}
+
+.btn{
+    background:#ffcc00;
+    color:#003366;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+.section{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    margin-top:30px;
+}
+
+.card{
+    background:white;
+    width:300px;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 12px rgba(0,0,0,0.15);
+}
+
+footer{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>OM Academy</h1>
+    <p>Knowledge • Discipline • Success</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Admissions</a>
+    <a href="#">Academics</a>
+    <a href="#">Gallery</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Welcome to OM Academy</h1>
+    <p>Empowering Students for a Bright Future</p>
+    <a href="#" class="btn">Apply Now</a>
+</section>
+
+<section class="section">
+    <h2>Our Programs</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Primary Education</h3>
+            <p>Building a strong educational foundation through engaging learning.</p>
+        </div>
+
+        <div class="card">
+            <h3>Secondary Education</h3>
+            <p>Preparing students for higher studies with quality education.</p>
+        </div>
+
+        <div class="card">
+            <h3>Sports & Activities</h3>
+            <p>Encouraging creativity, teamwork, leadership, and healthy living.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" style="background:#ffffff;">
+    <h2>Why Choose OM Academy?</h2>
+    <p>
+        ✔ Qualified & Experienced Teachers<br><br>
+        ✔ Smart Classrooms<br><br>
+        ✔ Computer & Science Labs<br><br>
+        ✔ Library Facilities<br><br>
+        ✔ Safe & Friendly Learning Environment
+    </p>
+</section>
+
+<footer>
+    <p>&copy; 2026 OM Academy. All Rights Reserved.</p>
+<p>website developed my Novel kushawaha</p>
+</footer>
+
+</body>
+</html>
